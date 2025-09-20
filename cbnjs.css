@@ -1,0 +1,195 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Ubuntu", sans-serif;
+    
+}
+main{
+    background-color: rgb(0,0,0,0.5);
+    
+    
+}
+main nav{
+    /* border: 2px solid green; */
+    height: 70px;
+    width: 100%;
+    background-color: rgb(35, 39, 42);
+    padding-top: 5px;
+
+}
+#d1{
+    /* border: 2px solid red; */
+    height: 50px;
+    width: 270px;
+    display: flex;
+    /* justify-content: flex-start; */
+    justify-content: center;
+    gap:7px;
+    justify-content: space-around;
+    margin-top: 8px;
+
+}
+#d1 img{
+    height: 40px;
+    justify-content: center;
+    justify-items: center;
+    padding: 5px;
+    cursor: pointer;
+
+}
+#d1 font{
+    font-size: 25px;
+    color: white;
+    padding: 8px;
+    cursor: pointer;
+}
+#d2{
+    /* border: 2px solid red; */
+    height: 50px;
+    width: 550px;
+    margin-top:-50px;
+    display: flex;
+    float: right;
+    font-size: 21px;
+    
+
+}
+#d2 li:hover{
+    cursor: pointer;
+    color: rgb(112, 116, 120);
+}
+#d2 ol{
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    gap: 50px;
+    justify-items: center;
+    padding: 15px;
+    color: white;
+
+}
+#d3{
+    border: 2px solid;
+    padding-left: 14px;
+}
+#sec1{
+    /* border: 2px solid red; */
+    height: 400px;
+    width: 900px;
+    margin-left: 300px;
+    margin-top: -700px;
+}
+#sec1 h1{
+    font-size: 40px;
+    color: white;
+    font-weight: 500;
+}
+#sec1 p{
+    font-size: 25px;
+    color: white;
+}
+/* #sec1 article{
+    border: 2px solid green;
+    height: 70px;
+    width: 300px;
+} */
+#sec1 article input{
+    /* border: 2px solid green; */
+    height: 50px;
+    width: 900px;
+    border-radius: 15px;
+}
+
+#sec1 article  input::placeholder{
+    font-size: 20px;
+    color: rgb(59, 56, 56);
+}
+footer{
+    /* border: 2px solid red; */
+    height: 300px;
+    width: 100%;
+    background-color: rgb(30, 36, 41);
+    margin-top: -200px;
+    display:inline-block;
+}
+#fs1{
+    /* border: 2px solid red; */
+    height: 42px;
+    background-color:   rgb(236, 114, 14);
+
+
+}
+#i1{
+    font-size: 25px;
+    font-weight: 60;
+    padding: 35px;
+
+} 
+#ad1 h4:hover{
+    cursor: pointer;
+    color: rgb(230, 96, 25);
+}
+#ad1{
+    color: white;
+    font-size: 19px;
+    word-spacing: 9px;
+}
+#ad1 h3{
+    cursor: pointer;
+    margin-left: 170px;
+    margin-top: -65px;
+}
+#ad1 h3:hover{
+    color: rgb(248, 129, 38);
+}
+#fs1 h1{
+    font-size: 15px;
+    font-weight: 100;
+
+}
+#i2,#i3,#i4{
+    text-decoration: underline;
+}
+footer article{
+    /* border: 2px solid rgb(85, 0, 255); */
+    height: 270px;
+
+}
+#a1{
+    display: flex;
+    justify-content: space-between;
+    justify-content: space-around;
+    padding: 45px;
+}
+#a1 div{
+    height: 250px;
+    /* border: 2px solid green; */
+    width: 320px;
+    
+}
+#ad1 img,h4{
+    height: 70px;
+    margin-top: 10px;
+}
+footer ol{
+    list-style: none;
+    line-height: 25px;
+    font-size: 15px;
+    
+    font-weight: 500;
+
+}
+footer ol>li{
+    
+    color: grey;
+    text-transform: uppercase;
+}
+footer ol>li+li{
+    color: rgb(255, 238, 238);
+    text-transform: capitalize;
+}
+footer ol>li:hover{
+    color: rgb(243, 134, 32);
+    cursor: pointer;
+}
